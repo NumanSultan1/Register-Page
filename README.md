@@ -1,6 +1,8 @@
 # Registration Form
 
-This is a simple registration form built using HTML and CSS.
+This is a simple registration form built using HTML and CSS as a university lab activity.
+
+![Registration form preview](register_preview.png)
 
 ## HTML Structure (index.html)
 The form contains the following elements:
@@ -24,3 +26,9 @@ The page is styled with the following rules:
 ## Project Files
 - `index.html`: The HTML structure of the registration form.
 - `activity2.css`: The stylesheet containing the colors and layout rules.
+
+## How to Run
+Clone the repo and open `index.html` in any browser. No build step needed.
+
+## Author
+**Syed Numan Shah**, BS Computer Science, COMSATS University Islamabad (Wah Campus)
